@@ -6,7 +6,7 @@ Die Aktualisierung vom RadlNavi ist automatisiert. Diese kann über GitHub getri
 * gehe zur Release Seite: https://github.com/MunichWays/radlnavi/releases
 * auf "Draft a new release" klicken
 * auf das Dropdown "Choose a tag" klicken und einen Tag eingeben, welcher mit "v" beginnt und am besten eins höher als der letzte Tag ist. Daraufhin wird eine Option auf "Create new tag 'v...' on publish" angezeigt. Diese anklicken. 
-* Titel und Beschreibung beliebig eingeben
+* Titel und Beschreibung beliebig eingeben, zum Beispiel "v13: Update OSM data"
 * "Set as the latest release" aktivieren ("Set as a pre-release" sollte nicht angehakt sein)
 * "Publish release" klicken und schon sollte der Automatismus im Hintergrund losrollen. 
 
