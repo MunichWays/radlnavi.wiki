@@ -1,5 +1,7 @@
 Welcome to the radlnavi wiki!
 
+Wir sind 2026 umgezogen nach munichways-radlnavi: https://github.com/MunichWays/munichways-radlnavi/wiki
+
 # OSM Daten Aktualisieren
 Die Aktualisierung vom RadlNavi ist automatisiert. Diese kann über GitHub getriggert werden. Dazu muss ein neues Release erstellt werden.
 
